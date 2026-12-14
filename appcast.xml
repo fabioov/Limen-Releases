@@ -3,6 +3,17 @@
     <channel>
         <title>EdgePlayer</title>
         <item>
+            <title>0.26.0</title>
+            <pubDate>Mon, 14 Dec 2026 09:45:46 -0300</pubDate>
+            <sparkle:version>72</sparkle:version>
+            <sparkle:shortVersionString>0.26.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- **Tarefas recorrentes:** escreva "tomar remédio todo dia 8h", "relatório toda sexta", "revisar a cada 2 semanas" ou "pagar aluguel todo dia 5", ou use o menu "Repetir" da tarefa. Funciona em português, inglês e espanhol.
+- A repetição é a do app Lembretes: sincroniza com o iPhone, e concluir a tarefa traz a próxima.
+]]></description>
+            <enclosure url="https://github.com/fabioov/Limen-Releases/releases/download/v0.26.0/Limen-0.26.0.dmg" length="7022964" type="application/octet-stream" sparkle:edSignature="zkZYZBDQRplhQngDvjEWhtpqqMkLAqbKkiLmL2H2jse2PX9nb5C7gXLWnigTKalZo34Xhse2JDLeR9sCDiTiAA=="/>
+        </item>
+        <item>
             <title>0.25.0</title>
             <pubDate>Thu, 03 Dec 2026 14:49:27 -0300</pubDate>
             <sparkle:version>71</sparkle:version>
@@ -12,7 +23,7 @@
 - **Lembretes corrigidos:** o alarme gravado no app Lembretes passa a usar a data e a hora exatas. Em tarefas antigas, tire o lembrete e ligue de novo para atualizar o alarme.
 - **Lembrete automático:** tarefas criadas com horário no texto (ex.: "ligar amanhã 15h") já nascem com lembrete, com opção para desligar.
 ]]></description>
-            <enclosure url="https://github.com/fabioov/Limen-Releases/releases/download/v0.25.0/Limen-0.25.0.dmg" length="6956646" type="application/octet-stream" sparkle:edSignature="y7b3oOdypqlCPl8j5mvG+kGGZu9tp6M7ZaGxEkILdAXRYNWtxLXI3xunpCksOWJSXvSWZ3ZBvWIHBlWzGhz/DA=="/>
+            <enclosure url="https://github.com/fabioov/Limen-Releases/releases/download/v0.26.0/Limen-0.25.0.dmg" length="6956646" type="application/octet-stream" sparkle:edSignature="y7b3oOdypqlCPl8j5mvG+kGGZu9tp6M7ZaGxEkILdAXRYNWtxLXI3xunpCksOWJSXvSWZ3ZBvWIHBlWzGhz/DA=="/>
         </item>
         <item>
             <title>0.24.0</title>
@@ -23,20 +34,7 @@
             <description sparkle:format="markdown"><![CDATA[- **Novo: Objetivos:** cadastre metas com prazo e atualize o percentual de progresso. O Limen mostra se você está no ritmo, atrasado ou vencido, guarda o histórico com notas e avisa quando o prazo se aproxima. O ícone na borda mostra o progresso geral, e há também um ícone opcional na barra de menus. Desligado por padrão: ative em Ajustes → Objetivos. Os dados ficam só no seu Mac.
 - **Tarefas mais simples:** a visão Lista saiu, porque repetia a Agenda. Ficam Agenda e Calendário. A Agenda ganhou "Concluídas hoje", mostra a data das tarefas atrasadas e respeita o ajuste "Só as de hoje e atrasadas".
 ]]></description>
-            <enclosure url="https://github.com/fabioov/Limen-Releases/releases/download/v0.25.0/Limen-0.24.0.dmg" length="6949759" type="application/octet-stream" sparkle:edSignature="1xIEoCAgpDroafnDEzDV0YQ5vdjfHPoDlU4bOUAnWOqjX0bOe6/RW2h/BgVUSOjdZeKy/ULr+Vev3hrF1iR7AQ=="/>
-        </item>
-        <item>
-            <title>0.23.0</title>
-            <pubDate>Tue, 24 Nov 2026 16:33:05 -0300</pubDate>
-            <sparkle:version>69</sparkle:version>
-            <sparkle:shortVersionString>0.23.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[- **Tarefas: visão Calendário:** além de Agenda e Lista, agora há o Calendário, com a semana (padrão) ou o mês, pontinhos nos dias com tarefas e a lista do dia escolhido embaixo. Tarefa nova nasce no dia selecionado.
-- **Tarefas: eventos do app Calendário (opcional):** nos Ajustes de Tarefas, ligue "Mostrar eventos do Calendário" e escolha quais calendários aparecem. Os eventos ficam só para ver, com botão "Entrar" nos links de reunião.
-- **Pomodoro: sessões:** crie sessões com etapas livres de foco e pausas (ex.: 25·5·25·5·25·10), com "Repetir ao terminar" e "Montar rápido". Ao fim, o Limen avisa. Escolha a sessão no painel da borda ou no menu da barra a qualquer momento; as durações antigas viram a sessão "Padrão".
-- **Atalhos e Captura com menu aberto:** os atalhos globais agora funcionam com um menu do Limen aberto, e a Captura já inclui o menu na imagem. Novo item "Capturar a tela" no menu da barra.
-]]></description>
-            <enclosure url="https://github.com/fabioov/Limen-Releases/releases/download/v0.25.0/Limen-0.23.0.dmg" length="6621106" type="application/octet-stream" sparkle:edSignature="da8KPeI8Z0MRU+JqqbKc5S1mOGEXydR3H9lBczLqjDspGKZxAOOpMQknHxCTaKCHMNfAzh/pYrrOYw363BvWBw=="/>
+            <enclosure url="https://github.com/fabioov/Limen-Releases/releases/download/v0.26.0/Limen-0.24.0.dmg" length="6949759" type="application/octet-stream" sparkle:edSignature="1xIEoCAgpDroafnDEzDV0YQ5vdjfHPoDlU4bOUAnWOqjX0bOe6/RW2h/BgVUSOjdZeKy/ULr+Vev3hrF1iR7AQ=="/>
         </item>
     </channel>
 </rss>
